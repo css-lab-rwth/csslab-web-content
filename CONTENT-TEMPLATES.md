@@ -247,7 +247,7 @@ copies in `public/images/logos/` (map in `ProjectPage.vue`).
 
 ```json
 "platforms": [
-  { "name": "Windows (x86_64)", "file": "/downloads/GICAT-Setup-1.1.1.exe", "ext": "EXE" }
+  { "name": "Windows (x86_64)", "file": "/downloads/GICAT-2.0.0.exe", "ext": "EXE" }
 ]
 ```
 
