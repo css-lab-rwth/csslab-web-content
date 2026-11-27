@@ -120,7 +120,7 @@
     "endDate": "2024-02-17",
     "type": "Meeting and workshop of the research group",
     "organizedBy": "Gabriele Gramelsberger, CSS Lab / KHK \"Cultures of Research\"",
-    "description": "(Hannes Rickli (ZHdK Zürich), Valentin Vuksic (ZHdK Zürich), Hans-Jörg Rheinberger (MPI for History of Science Berlin), Phillip Fischer (Alfred Wegener Institute Helgoland), Hans Hofmann (University of Texas at Austin), Christoph Hoffmann (University of Lucerne), Gabriele Gramelsberger (RWTH Aachen University)",
+    "description": "(Hannes Rickli (ZHdK Zürich), Valentin Vuksic (ZHdK Zürich), Hans-Jörg Rheinberger (MPI for History of Science Berlin), Phillip Fischer (Alfred Wegener Institute Helgoland), Hans Hofmann (University of Texas at Austin), Christoph Hoffmann (University of Lucerne), Gabriele Gramelsberger (RWTH Aachen University))",
     "location": "Kate Hamburger Kolleg \"Cultures of Research\", Theaterstrasse 75, Aachen",
     "done": "",
     "program": ""
@@ -529,7 +529,7 @@
     "endDate": "2020-06-26",
     "type": " Interactive Online Workshop",
     "organizedBy": "Andreas Kaminski, CSS Lab",
-    "description": "The workshop discusses the EU-funded project iBorderCtrl in which computer technology is developed to screen persons who want to immigrate into the EU. iBorderCtrl is a test battery that spans over biometric modules, evaluations of Social Media Data and Risk Based Assessment Tools). One of these modules is an AI-lie detector, named Automatic Deception Detection System (ADDS). The workshop focuses on the ADDS and its implementation on three border locations of the EU (Latvia, Ungary and Greece).",
+    "description": "The workshop discusses the EU-funded project iBorderCtrl in which computer technology is developed to screen persons who want to immigrate into the EU. iBorderCtrl is a test battery that spans over biometric modules, evaluations of Social Media Data and Risk Based Assessment Tools. One of these modules is an AI-lie detector, named Automatic Deception Detection System (ADDS). The workshop focuses on the ADDS and its implementation on three border locations of the EU (Latvia, Hungary and Greece).",
     "location": "Human Technology Centre, RWTH Aachen and online on Zoom",
     "done": "false"
   },

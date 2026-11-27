@@ -1,7 +1,7 @@
 [
     {
     "date": "December 2025",
-    "name": "KHK Workshop (16 December 2025",
+    "name": "KHK Workshop (16 December 2025)",
     "semester": "W26",
     "type": "workshop"
   }, 
@@ -91,19 +91,19 @@
   },
     {
     "date": "January 2023",
-    "name": "Lena Kästner: Lecture: „Explaining AI Through the Scientific Perspective”",
+    "name": "Lena Kästner: Lecture: „Explaining AI Through the Scientific Perspective“",
     "semester": "W23",
     "type": "external"
   },
     {
     "date": "January 2023",
-    "name": "Thomas Bedorf(FernUniversität in Hagen): Lecture: „Digital Hermeneutics”",
+    "name": "Thomas Bedorf (FernUniversität in Hagen): Lecture: „Digital Hermeneutics“",
     "semester": "W23",
     "type": "external"
   },
   {
     "date": "November 2022",
-    "name": "C. Thi NguyenLecture: „The Seductions of Clarity”",
+    "name": "C. Thi Nguyen: Lecture: „The Seductions of Clarity“",
     "semester": "W23",
     "type": "external"
   },
@@ -289,7 +289,7 @@
   },
   {
     "date": "June 2020",
-    "name": "Andreas Kaminiski, Keeley Crockett, James O'Shea, Bernd Lahno (RWTH Aachen University, University of Manchester, Konstanz): Workshop: „Modeling Trust in AI“ (Interactive online-Workshop) (23 June 2020)",
+    "name": "Andreas Kaminski, Keeley Crockett, James O'Shea, Bernd Lahno (RWTH Aachen University, University of Manchester, Konstanz): Workshop: „Modeling Trust in AI“ (Interactive online-Workshop) (23 June 2020)",
     "semester": "S20",
     "type": "workshop"
   },
