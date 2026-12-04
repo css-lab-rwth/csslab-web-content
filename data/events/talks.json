@@ -2,6 +2,7 @@
   {
     "name": "AI in Scientific Research: A Methodological Revolution?",
     "by": "pantsar",
+    "with": [],
     "date": "4 December 2026",
     "startDate": "2026-12-04",
     "endDate": "2026-12-04",
@@ -9,9 +10,10 @@
     "in": "",
     "institution": "Leuphana University of Lüneburg"
   },
-    {
+  {
     "name": "The need for ethical guidelines in mathematical research in the time of generative AI",
     "by": "pantsar",
+    "with": [],
     "date": "7 April 2025",
     "startDate": "2025-04-07",
     "endDate": "2025-04-07",
@@ -19,9 +21,10 @@
     "in": "",
     "institution": "Heriot-Watt University, Edinburgh"
   },
-            {
+  {
     "name": "The future of mathematicians, human and artificial",
     "by": "pantsar",
+    "with": [],
     "date": "26 March 2025",
     "startDate": "2025-03-26",
     "endDate": "2025-03-26",
@@ -29,9 +32,10 @@
     "in": "",
     "institution": "RWTH Aachen University"
   },
-              {
+  {
     "name": "Recognizing artificial mathematical intelligence in theorem proving",
     "by": "pantsar",
+    "with": [],
     "date": "5 March 2025",
     "startDate": "2025-03-05",
     "endDate": "2025-03-25",
@@ -39,9 +43,10 @@
     "in": "",
     "institution": "University of Sydney"
   },
-            {
+  {
     "name": "The Future of MathematicalResearch in the Age of Generative AI",
     "by": "pantsar",
+    "with": [],
     "date": "28 February 2025",
     "startDate": "2025-02-28",
     "endDate": "2025-02-28",
@@ -49,9 +54,10 @@
     "in": "",
     "institution": "Macquarie University, Sydney"
   },
-              {
+  {
     "name": "Mathematical research in the age of generative AI",
     "by": "pantsar",
+    "with": [],
     "date": "28 November 2024",
     "startDate": "2024-11-28",
     "endDate": "2024-11-28",
@@ -59,9 +65,10 @@
     "in": "",
     "institution": ""
   },
-              {
+  {
     "name": "Logical foundations of science in the age of generative AI",
     "by": "pantsar",
+    "with": [],
     "date": "12 November 2024",
     "startDate": "2024-11-12",
     "endDate": "2024-11-12",
@@ -69,9 +76,10 @@
     "in": "",
     "institution": "RWTH Aachen"
   },
-              {
+  {
     "name": "Peirce’s philosophy of notations and the trade-offs in numeral symbol systems",
     "by": "pantsar",
+    "with": [],
     "date": "28 September 2024",
     "startDate": "2024-09-28",
     "endDate": "2024-09-28",
@@ -79,9 +87,10 @@
     "in": "",
     "institution": "Münster"
   },
-              {
+  {
     "name": "Theorem proving with and by AI",
     "by": "pantsar",
+    "with": [],
     "date": "19 September 2024",
     "startDate": "2024-09-19",
     "endDate": "2024-09-19",
@@ -89,9 +98,10 @@
     "in": "",
     "institution": "University of Sassari, Alghero"
   },
-              {
+  {
     "name": "Against the time travel of social constructs",
     "by": "pantsar",
+    "with": [],
     "date": "12 July 2024",
     "startDate": "2024-07-12",
     "endDate": "2024-07-12",
@@ -99,9 +109,10 @@
     "in": "",
     "institution": "TU Darmstadt"
   },
-              {
+  {
     "name": "From numerical cognition to epistemology of arithmetic",
     "by": "pantsar",
+    "with": [],
     "date": "16 May 2024",
     "startDate": "2024-05-24",
     "endDate": "2024-05-24",
@@ -109,9 +120,10 @@
     "in": "",
     "institution": "RWTH Aachen University"
   },
-              {
+  {
     "name": "Commentary on Pii Telakivi: From Extended Cognition to Extended Consciousness",
     "by": "pantsar",
+    "with": [],
     "date": "22 March 2024",
     "startDate": "2024-03-22",
     "endDate": "2024-03-22",
@@ -119,9 +131,10 @@
     "in": "",
     "institution": "Macquarie University, Sydney"
   },
-              {
+  {
     "name": "The cultural evolution of number concepts",
     "by": "pantsar",
+    "with": [],
     "date": "5 March 2024",
     "startDate": "2024-03-05",
     "endDate": "2024-04-05",
@@ -129,9 +142,10 @@
     "in": "",
     "institution": "Macquarie University, Sydney"
   },
-              {
+  {
     "name": "From numerical cognition to the epistemology of arithmetic – a pre-book launch talk",
     "by": "pantsar",
+    "with": [],
     "date": "28 February 2024",
     "startDate": "2024-02-24",
     "endDate": "2024-02-24",
@@ -139,9 +153,10 @@
     "in": "",
     "institution": "University of Wollongong"
   },
-              {
+  {
     "name": "Arithmetic and proto-arithmetic: the need for clear conceptual distinctions in computational cognitive sciences",
     "by": "pantsar",
+    "with": [],
     "date": "15 January 2024",
     "startDate": "2024-01-15",
     "endDate": "2024-01-15",
@@ -149,9 +164,10 @@
     "in": "",
     "institution": "UFMG Belo Horizonte"
   },
-          {
+  {
     "name": "Arithmetic and proto-arithmetic: the need for clear conceptual distinctions in computational cognitive sciences",
     "by": "pantsar",
+    "with": [],
     "date": "14 November 2023",
     "startDate": "2023-11-14",
     "endDate": "2023-11-14",
@@ -159,9 +175,10 @@
     "in": "",
     "institution": "Warsaw University of Technology"
   },
-          {
+  {
     "name": "Scaffolding as a useful notion in the cognitive sciences",
     "by": "pantsar",
+    "with": [],
     "date": "8 November 2023",
     "startDate": "2023-11-08",
     "endDate": "2023-11-08",
@@ -169,9 +186,10 @@
     "in": "",
     "institution": "RWTH Aachen"
   },
-          {
+  {
     "name": "Recognising artificial mathematical intelligence",
     "by": "pantsar",
+    "with": [],
     "date": "30 August 2023",
     "startDate": "2023-08-30",
     "endDate": "2023-08-30",
@@ -179,9 +197,10 @@
     "in": "",
     "institution": "University of Oslo"
   },
-          {
+  {
     "name": "Arithmetic and proto-arithmetic: the need for clear conceptual distinctions in computational cognitive sciences",
     "by": "pantsar",
+    "with": [],
     "date": "23 June 2023",
     "startDate": "2023-06-23",
     "endDate": "2023-06-23",
@@ -189,9 +208,10 @@
     "in": "",
     "institution": "RWTH Aachen"
   },
-          {
+  {
     "name": "How numerical symbols shape arithmetical cognition",
     "by": "pantsar",
+    "with": [],
     "date": "8 June 2023",
     "startDate": "2023-06-08",
     "endDate": "2023-06-08",
@@ -199,9 +219,10 @@
     "in": "",
     "institution": "University of Cologne"
   },
-          {
+  {
     "name": "Recognising artificial mathematical intelligence",
     "by": "pantsar",
+    "with": [],
     "date": "27 May 2023",
     "startDate": "2023-05-27",
     "endDate": "2023-05-27",
@@ -209,9 +230,10 @@
     "in": "",
     "institution": "Munich Center for Mathematical Philosophy, LMU Munich"
   },
-          {
+  {
     "name": "Recognising artificial mathematical intelligence",
     "by": "pantsar",
+    "with": [],
     "date": "5 June 2023",
     "startDate": "2023-05-05",
     "endDate": "2023-05-05",
@@ -219,9 +241,10 @@
     "in": "Varieties of Science workshop",
     "institution": "Bucharest"
   },
-          {
+  {
     "name": "Arithmetic and proto-arithmetic: the need for clear conceptual distinctions in research on numerical cognition",
     "by": "pantsar",
+    "with": [],
     "date": "4 Mat 2023",
     "startDate": "2023-05-04",
     "endDate": "2023-05-04",
@@ -229,9 +252,10 @@
     "in": "",
     "institution": "University of Bucharest"
   },
-          {
+  {
     "name": "The counting animal",
     "by": "pantsar",
+    "with": [],
     "date": "21 April 2023",
     "startDate": "2023-04-21",
     "endDate": "2023-04-21",
@@ -239,9 +263,10 @@
     "in": "",
     "institution": "Aalborg University, Copenhagen"
   },
-      {
+  {
     "name": "Recognising artificial mathematical intelligence",
     "by": "pantsar",
+    "with": [],
     "date": "27 February 2023",
     "startDate": "2023-02-27",
     "endDate": "2023-02-27",
@@ -249,9 +274,10 @@
     "in": "",
     "institution": "Macquarie University, Sydney"
   },
-        {
+  {
     "name": "Recognising artificial mathematical intelligence",
     "by": "pantsar",
+    "with": [],
     "date": "22 December 2022",
     "startDate": "2022-12-22",
     "endDate": "2022-12-22",
@@ -262,6 +288,7 @@
   {
     "name": "Philosophical Considerations on Machine Learning in Scientific Research",
     "by": "gramelsberger",
+    "with": [],
     "date": "19 January 2021",
     "startDate": "2021-01-19",
     "endDate": "2021-01-19",
@@ -272,6 +299,7 @@
   {
     "name": "Die Extrapolation möglicher Zukünfte: Prognosemodelle in der Klimaforschung",
     "by": "gramelsberger",
+    "with": [],
     "date": "5 February 2021",
     "startDate": "2021-02-05",
     "endDate": "2021-02-05",
@@ -282,6 +310,7 @@
   {
     "name": "Maschinenrationale Sozialität. Kritik der in maschinelle Lernverfahren eingeschrieben Sozialität",
     "by": "gramelsberger",
+    "with": [],
     "date": "3 March 2021",
     "startDate": "2021-03-03",
     "endDate": "2021-03-03",
@@ -292,6 +321,7 @@
   {
     "name": "Save the Code! Die Geschichte wissenschaftlicher Software erforschen",
     "by": "gramelsberger",
+    "with": [],
     "date": "8 June 2021",
     "startDate": "2021-06-08",
     "endDate": "2021-06-08",
@@ -302,6 +332,7 @@
   {
     "name": "The Curls of Water. Digital water, discrete flow, and curly eddies",
     "by": "gramelsberger",
+    "with": [],
     "date": "18 June 2021",
     "startDate": "2021-06-18",
     "endDate": "2021-06-18",
@@ -312,6 +343,7 @@
   {
     "name": "Using machine learning for tackling the cloud parametrization deadlock in climate models",
     "by": "gramelsberger",
+    "with": [],
     "date": "26 August 2021",
     "startDate": "2021-08-26",
     "endDate": "2021-08-26",
@@ -322,16 +354,20 @@
   {
     "name": "Probabilistische Gestik: Zur sozialen Dimension von Algorithmen in Mensch-Roboter-Interaktionen",
     "by": "gramelsberger",
+    "with": [
+      "Dawid Kasprowicz"
+    ],
     "date": "9 September 2021",
     "startDate": "2021-09-09",
     "endDate": "2021-09-09",
-    "type": "(together with Dawid Kasprowicz)",
+    "type": "",
     "in": "16. International Congress of the German Society of Semtiotics",
     "institution": "TU Chemnitz"
   },
   {
     "name": "Superhuman AI",
     "by": "gramelsberger",
+    "with": [],
     "date": "30 September 2021",
     "startDate": "2021-09-30",
     "endDate": "2021-09-30",
@@ -342,6 +378,7 @@
   {
     "name": "Prototyping future ontologies. Model cascades as tools for backward chaining possible futures",
     "by": "gramelsberger",
+    "with": [],
     "date": "4 October 2021",
     "startDate": "2021-10-04",
     "endDate": "2021-10-04",
@@ -352,6 +389,7 @@
   {
     "name": "Collaborating with Machines. Researchers meet ML-Algorithms",
     "by": "gramelsberger",
+    "with": [],
     "date": "23 November 2021",
     "startDate": "2021-11-23",
     "endDate": "2021-11-23",
@@ -362,6 +400,7 @@
   {
     "name": "Machine Learning. An Emerging Experimental Culture in Science",
     "by": "gramelsberger",
+    "with": [],
     "date": "2 February 2022",
     "startDate": "2022-02-02",
     "endDate": "2022-02-02",
@@ -372,6 +411,7 @@
   {
     "name": "Modelle - Kulturtechniken des Konjekturalen",
     "by": "gramelsberger",
+    "with": [],
     "date": "10 February 2022",
     "startDate": "2022-02-10",
     "endDate": "2022-02-10",
@@ -382,6 +422,7 @@
   {
     "name": "Prospektive Performanz. Versuch einer Philosophie der Prognostik",
     "by": "gramelsberger",
+    "with": [],
     "date": "25 February 2022",
     "startDate": "2022-02-25",
     "endDate": "2022-02-25",
@@ -392,6 +433,7 @@
   {
     "name": "Maschinenrationalität",
     "by": "gramelsberger",
+    "with": [],
     "date": "29 March 2022",
     "startDate": "2022-03-29",
     "endDate": "2022-03-29",
@@ -402,6 +444,7 @@
   {
     "name": "KI-Geschichte entlang der jeweils im Fokus stehenden Spiele",
     "by": "gramelsberger",
+    "with": [],
     "date": "14 May 2022",
     "startDate": "2022-05-14",
     "endDate": "2022-05-14",
@@ -412,6 +455,7 @@
   {
     "name": "Algorithmizität. Eine philosophische Perspektive",
     "by": "gramelsberger",
+    "with": [],
     "date": "10 June 2022",
     "startDate": "2022-06-10",
     "endDate": "2022-06-10",
@@ -422,6 +466,7 @@
   {
     "name": "Zur Wissenschaftskritik des Engineering of Science",
     "by": "gramelsberger",
+    "with": [],
     "date": "26 June 2022",
     "startDate": "2022-06-26",
     "endDate": "2022-06-26",
@@ -432,16 +477,20 @@
   {
     "name": "Reproducibility Expectations & Issues in Computer-based Simulation sui generis",
     "by": "gramelsberger",
+    "with": [
+      "Andreas Kaminski"
+    ],
     "date": "2 July 2022",
     "startDate": "2022-07-02",
     "endDate": "2022-07-02",
-    "type": "(together with Andreas Kaminski). SPSP Conference 2022",
+    "type": "SPSP Conference 2022",
     "in": "Society for Philosophy of Science in Practice",
     "institution": "University of Gent"
   },
   {
     "name": "Computational Science Studies. Methoden, Ansätze, Problem- und Fragestellungen",
     "by": "gramelsberger",
+    "with": [],
     "date": "7 July 2022",
     "startDate": "2022-07-07",
     "endDate": "2022-07-07",
@@ -452,6 +501,7 @@
   {
     "name": "Computer Signals I & II (2012-2020). Artists, philosophers, and historians in biological labs",
     "by": "gramelsberger",
+    "with": [],
     "date": "24. April 2023",
     "startDate": "2023-04-24",
     "endDate": "2023-04-24",
@@ -462,6 +512,7 @@
   {
     "name": "Herausforderungen von Digital Humanities in der Zukunft",
     "by": "gramelsberger",
+    "with": [],
     "date": "31 March 2023",
     "startDate": "2023-03-31",
     "endDate": "2023-03-31",
@@ -472,6 +523,7 @@
   {
     "name": "Berlin Group & Vienna Circle. Varieties and commonalities in early philosophy of science",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 May 2023",
     "startDate": "2023-05-06",
     "endDate": "2023-05-06",
@@ -482,6 +534,7 @@
   {
     "name": "Computational Science Studies",
     "by": "gramelsberger",
+    "with": [],
     "date": "17 May 2023",
     "startDate": "2023-05-17",
     "endDate": "2023-05-17",
@@ -492,6 +545,7 @@
   {
     "name": "Projektion, Invertierung, Perspektive. Bauersfelds Modell II als Vorwegnahme des modernen Simulationsverständnisses",
     "by": "gramelsberger",
+    "with": [],
     "date": "5 June 2023",
     "startDate": "2023-06-05",
     "endDate": "2023-06-05",
@@ -502,6 +556,7 @@
   {
     "name": "Wendepunkte als Gegenstand der Erkenntnistheorie",
     "by": "gramelsberger",
+    "with": [],
     "date": "9 June 2023",
     "startDate": "2023-06-09",
     "endDate": "2023-06-09",
@@ -512,6 +567,7 @@
   {
     "name": "Affective Infrastructure. Towards the Naturalization of the Digital",
     "by": "gramelsberger",
+    "with": [],
     "date": "18 September 2023",
     "startDate": "2023-09-18",
     "endDate": "2023-09-18",
@@ -522,6 +578,7 @@
   {
     "name": "Philosophie des Digitalen",
     "by": "gramelsberger",
+    "with": [],
     "date": "20 September 2023",
     "startDate": "2023-09-20",
     "endDate": "2023-09-20",
@@ -532,6 +589,7 @@
   {
     "name": "Life from Scratch",
     "by": "gramelsberger",
+    "with": [],
     "date": "25 October 2023",
     "startDate": "2023-10-25",
     "endDate": "2023-10-25",
@@ -542,6 +600,7 @@
   {
     "name": "Philosophy of the Digital",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 November 2023",
     "startDate": "2023-11-06",
     "endDate": "2023-11-06",
@@ -552,6 +611,7 @@
   {
     "name": "History of Philosophy of Science - The Berlin Group and its Legacy",
     "by": "gramelsberger",
+    "with": [],
     "date": "7 November 2023",
     "startDate": "2023-11-07",
     "endDate": "2023-11-07",
@@ -562,6 +622,7 @@
   {
     "name": "Panoptikon der Daten",
     "by": "gramelsberger",
+    "with": [],
     "date": "15 November 2023",
     "startDate": "2023-11-15",
     "endDate": "2023-11-15",
@@ -572,6 +633,7 @@
   {
     "name": "Philosophie des Digitalen. Digitalisierung und Digitalität hinterfragt",
     "by": "gramelsberger",
+    "with": [],
     "date": "15 November 2023",
     "startDate": "2023-11-15",
     "endDate": "2023-11-15",
@@ -582,6 +644,7 @@
   {
     "name": "Philosophie des Digitalen - Zeichen- und Werkzeuge der Operationalisierung des Geistes",
     "by": "gramelsberger",
+    "with": [],
     "date": "17 November 2023",
     "startDate": "2023-11-17",
     "endDate": "2023-11-17",
@@ -592,6 +655,7 @@
   {
     "name": "Autonomie des Maschinellen",
     "by": "gramelsberger",
+    "with": [],
     "date": "22 September 2022",
     "startDate": "2022-09-22",
     "endDate": "2022-09-22",
@@ -602,6 +666,7 @@
   {
     "name": "Superhuman AI. Out-performing des Menschen durch seine Maschinen?",
     "by": "gramelsberger",
+    "with": [],
     "date": "24 September 2022",
     "startDate": "2022-09-24",
     "endDate": "2022-09-24",
@@ -612,6 +677,7 @@
   {
     "name": "Die Aktualität von Kant in der Neurowissenschaft",
     "by": "gramelsberger",
+    "with": [],
     "date": "28 October 2022",
     "startDate": "2022-10-28",
     "endDate": "2022-10-28",
@@ -622,6 +688,7 @@
   {
     "name": "Digital twin, metaverse and computer-based simulation",
     "by": "gramelsberger",
+    "with": [],
     "date": "4 November 2022",
     "startDate": "2022-11-04",
     "endDate": "2022-11-04",
@@ -632,6 +699,7 @@
   {
     "name": "Struktur und Signatur des Digitalen",
     "by": "gramelsberger",
+    "with": [],
     "date": "3 December 2022",
     "startDate": "2022-12-03",
     "endDate": "2022-12-03",
@@ -642,6 +710,7 @@
   {
     "name": "Industrial Metaverse and its associated technologies",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 December 2023",
     "startDate": "2023-12-06",
     "endDate": "2023-12-06",
@@ -650,18 +719,20 @@
     "institution": "RWTH Aachen University"
   },
   {
-      "name": "John von Neumanns 'linguistic turn' des Coding und seine Folgen für die Wissenschaft",
-      "by": "gramelsberger",
-      "date": "9 December 2022",
-      "startDate": "2022-12-09",
-      "endDate": "2022-12-09",
-      "type": "Workshop",
-      "in": "Digitale Schriftlichkeit. Programmieren, Prozessieren und Codieren von Schrift",
-      "institution": "University of Düsseldorf"
-    },
+    "name": "John von Neumanns 'linguistic turn' des Coding und seine Folgen für die Wissenschaft",
+    "by": "gramelsberger",
+    "with": [],
+    "date": "9 December 2022",
+    "startDate": "2022-12-09",
+    "endDate": "2022-12-09",
+    "type": "Workshop",
+    "in": "Digitale Schriftlichkeit. Programmieren, Prozessieren und Codieren von Schrift",
+    "institution": "University of Düsseldorf"
+  },
   {
     "name": "Covariant Extensions: Erfahrungswissenschaften und digitalisierte Wissenschaft",
     "by": "kasprowicz",
+    "with": [],
     "date": "28 June 2022",
     "startDate": "2022-06-28",
     "endDate": "2022-07-02",
@@ -672,6 +743,7 @@
   {
     "name": "L’énaction et l’énactivisme: Les concepts fondamentaux et les approches courantes",
     "by": "kasprowicz",
+    "with": [],
     "date": "9 December 2021",
     "startDate": "2021-12-09",
     "endDate": "2021-12-09",
@@ -680,8 +752,11 @@
     "institution": "Université de Rouen Normandie"
   },
   {
-    "name": "(with Gabriele Gramelsberger) Probabilistische Gestik: Zur sozialen Dimension von Algorithmen in Mensch-Roboter-Interaktionen",
+    "name": "Probabilistische Gestik: Zur sozialen Dimension von Algorithmen in Mensch-Roboter-Interaktionen",
     "by": "kasprowicz",
+    "with": [
+      "Gabriele Gramelsberger"
+    ],
     "date": "28 September - 02 October 2021",
     "startDate": "2021-09-28",
     "endDate": "2021-10-02",
@@ -690,8 +765,13 @@
     "institution": "TU Chemnitz"
   },
   {
-    "name": "(with Daniel Wenz, Frederik Kerksieck and Daniel Maschmamm) GICAT - General Isomorphic Code Analysis Tool.",
+    "name": "GICAT - General Isomorphic Code Analysis Tool.",
     "by": "kasprowicz",
+    "with": [
+      "Daniel Wenz",
+      "Frederik Kerksieck",
+      "Daniel Maschmann"
+    ],
     "date": "03 July 2021",
     "startDate": "2021-07-02",
     "endDate": "2021-07-03",
@@ -702,6 +782,7 @@
   {
     "name": "„Animal“ as a Problem of „Animal“ Ethics.",
     "by": "kraemer",
+    "with": [],
     "date": "09 June 2021",
     "startDate": "2021-06-09",
     "endDate": "2021",
@@ -712,6 +793,9 @@
   {
     "name": "Von der Syntax zur Semantik. ICE-Tools für Programmcodes in den Wissenschaften",
     "by": "schuettler",
+    "with": [
+      "Dawid Kasprowicz"
+    ],
     "date": "21 November 2019",
     "startDate": "2019-11-21",
     "endDate": "2019-11-22",
@@ -722,6 +806,9 @@
   {
     "name": "Coding, Valuing and Knowing: Intersections in the Practice of Programming",
     "by": "schuettler",
+    "with": [
+      "Dawid Kasprowicz"
+    ],
     "date": "6-7 May 2019",
     "startDate": "2019-05-06",
     "endDate": "2019-05-07",
@@ -732,6 +819,7 @@
   {
     "name": "Der Körper auf Tauchstation. Zu einer Wissensgeschichte der Immersion",
     "by": "kasprowicz",
+    "with": [],
     "date": "17 November 2020",
     "startDate": "2020-11-17",
     "endDate": "2020",
@@ -742,6 +830,7 @@
   {
     "name": "Immersive Tests: Gasgemische als zeitkritische Medien",
     "by": "kasprowicz",
+    "with": [],
     "date": "01 October 2020",
     "startDate": "2020-10-01",
     "endDate": "2020",
@@ -752,6 +841,7 @@
   {
     "name": "Medien und Verantwortung in der Wissensgesellschaft. Beitrag zum Workshop Schuldhaftes Nichtwissen",
     "by": "kraemer",
+    "with": [],
     "date": "03 July 2020",
     "startDate": "2020-07-03",
     "endDate": "2020",
@@ -762,6 +852,7 @@
   {
     "name": "Haben Roboter eine Würde?",
     "by": "kraemer",
+    "with": [],
     "date": "04 February 2020",
     "startDate": "2020-02-04",
     "endDate": "2020",
@@ -772,6 +863,7 @@
   {
     "name": "Selbstlernende Klimamodelle",
     "by": "gramelsberger",
+    "with": [],
     "date": "27 February 2020",
     "startDate": "2020-02-27",
     "endDate": "2020-02-27",
@@ -782,6 +874,7 @@
   {
     "name": "Science of Science: Simulation Models in Climate Research",
     "by": "gramelsberger",
+    "with": [],
     "date": "30 January 2020",
     "startDate": "2020-01-30",
     "endDate": "2020-01-30",
@@ -792,6 +885,7 @@
   {
     "name": "About animals in I’m a Celebrity … Get Me Out of Here",
     "by": "kraemer",
+    "with": [],
     "date": "5-6 December 2019",
     "startDate": "2019-12-05",
     "endDate": "2019-12-06",
@@ -802,6 +896,9 @@
   {
     "name": "Computational Science Studies. Software-Tools for Philosophers",
     "by": "gramelsberger",
+    "with": [
+      "Dawid Kasprowicz"
+    ],
     "date": "28 November 2019",
     "startDate": "2019-11-28",
     "endDate": "2019-11-28",
@@ -810,8 +907,11 @@
     "institution": "Ruhr University Bochum"
   },
   {
-    "name": "(with Lisa Schüttler) Von der Syntax zur Semantik. ICE-Tools für Programmcodes in den Wissenschaften",
+    "name": "Von der Syntax zur Semantik. ICE-Tools für Programmcodes in den Wissenschaften",
     "by": "kasprowicz",
+    "with": [
+      "Lisa Schüttler"
+    ],
     "date": "21 November 2019",
     "startDate": "2019-11-21",
     "endDate": "2019-11-22",
@@ -822,6 +922,7 @@
   {
     "name": "Asymptotik – Finales Anschmiegen an das Unendliche",
     "by": "gramelsberger",
+    "with": [],
     "date": "15 November 2019",
     "startDate": "2019-11-15",
     "endDate": "2019-11-15",
@@ -832,6 +933,7 @@
   {
     "name": "Machine Learning in Material Science",
     "by": "gramelsberger",
+    "with": [],
     "date": "12 November 2019",
     "startDate": "2019-11-12",
     "endDate": "2019-11-12",
@@ -842,6 +944,7 @@
   {
     "name": "John von Neumanns Digitaler Windkanal",
     "by": "gramelsberger",
+    "with": [],
     "date": "8 November 2019",
     "startDate": "2019-11-08",
     "endDate": "2019-11-08",
@@ -852,6 +955,7 @@
   {
     "name": "Algorithms, Design and New Forms/Objects",
     "by": "gramelsberger",
+    "with": [],
     "date": "23 October 2019",
     "startDate": "2019-10-23",
     "endDate": "2019-10-23",
@@ -862,6 +966,7 @@
   {
     "name": "Menschenwürde und Reality TV – ein Widerspruch?",
     "by": "kraemer",
+    "with": [],
     "date": "26-27 September 2019",
     "startDate": "2019-09-26",
     "endDate": "2019-09-27",
@@ -872,6 +977,7 @@
   {
     "name": "Towards Wetware Computing",
     "by": "gramelsberger",
+    "with": [],
     "date": "13 July 2019",
     "startDate": "2019-07-13",
     "endDate": "2019-07-13",
@@ -882,6 +988,7 @@
   {
     "name": "The intuitive interface - or the proximity of robots",
     "by": "kasprowicz",
+    "with": [],
     "date": "4 March 2020",
     "startDate": "2020-03-04",
     "endDate": "2020-03-04",
@@ -890,8 +997,11 @@
     "institution": "Congress Center Málaga, Spain"
   },
   {
-    "name": "(with Gabriele Gramelsberger) Computational Science Studies. Software-Tools for Philosophers",
+    "name": "Computational Science Studies. Software-Tools for Philosophers",
     "by": "kasprowicz",
+    "with": [
+      "Gabriele Gramelsberger"
+    ],
     "date": "28 November 2019",
     "startDate": "2019-11-28",
     "endDate": "2019-11-28",
@@ -902,6 +1012,7 @@
   {
     "name": "Human Kinaesthetics for Robots",
     "by": "kasprowicz",
+    "with": [],
     "date": "4-5 July 2019",
     "startDate": "2019-07-04",
     "endDate": "2019-07-05",
@@ -912,6 +1023,7 @@
   {
     "name": "Designing Workplaces through Machine Environments – The Action Office and the Human Factors Engineering",
     "by": "kasprowicz",
+    "with": [],
     "date": "25 Octobre 2019",
     "startDate": "2019-10-24",
     "endDate": "2019-10-27",
@@ -922,6 +1034,7 @@
   {
     "name": "From Cockpit to Cubicle – How the Human Factors Engineering Influenced Office Design",
     "by": "kasprowicz",
+    "with": [],
     "date": "30-31 Octobre 2019",
     "startDate": "2019-10-30",
     "endDate": "2019-10-30",
@@ -932,6 +1045,7 @@
   {
     "name": "Prozessierung von Datenmaterialien in der Forschung. Spuren digitaler Forschung",
     "by": "gramelsberger",
+    "with": [],
     "date": "25-28 September 2019",
     "startDate": "2019-09-25",
     "endDate": "2019-09-28",
@@ -942,6 +1056,7 @@
   {
     "name": "Global Game/AI-Ecosystem driving 2020s Industry 4.0",
     "by": "gramelsberger",
+    "with": [],
     "date": "17-21 June 2019",
     "startDate": "2019-07-17",
     "endDate": "2019-07-21",
@@ -952,6 +1067,7 @@
   {
     "name": "Hermeneutik der Maschinen",
     "by": "gramelsberger",
+    "with": [],
     "date": "11-12 July 2019",
     "startDate": "2019-07-11",
     "endDate": "2019-07-12",
@@ -962,6 +1078,7 @@
   {
     "name": "Technizität grenzrealisierender Rückkopplungen und deren Folgen für die Un/Verfügbarkeiten der Selbstaffizierung",
     "by": "gramelsberger",
+    "with": [],
     "date": "21-22 June 2019",
     "startDate": "2019-07-21",
     "endDate": "2019-07-22",
@@ -972,6 +1089,7 @@
   {
     "name": "Immersion & Interface. Anmerkungen zu einem medienanthropologischen Konnex",
     "by": "kasprowicz",
+    "with": [],
     "date": "13 June 2019",
     "startDate": "2019-06-13",
     "endDate": "2019-06-13",
@@ -982,6 +1100,7 @@
   {
     "name": "Digitalisierung der Forschung",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 June 2019",
     "startDate": "2019-06-06",
     "endDate": "2019-06-06",
@@ -992,6 +1111,7 @@
   {
     "name": "Rheologie des Medialen",
     "by": "gramelsberger",
+    "with": [],
     "date": "23-25 May 2019",
     "startDate": "2019-05-23",
     "endDate": "2019-05-25",
@@ -1000,8 +1120,11 @@
     "institution": "University of Düsseldorf"
   },
   {
-    "name": "(with Lisa Schüttler) Coding, Valuing and Knowing: Intersections in the Practice of Programming",
-    "by": "kasprowicz, schuettler",
+    "name": "Coding, Valuing and Knowing: Intersections in the Practice of Programming",
+    "by": "kasprowicz",
+    "with": [
+      "Lisa Schüttler"
+    ],
     "date": "6-7 May 2019",
     "startDate": "2019-05-06",
     "endDate": "2019-05-07",
@@ -1012,6 +1135,7 @@
   {
     "name": "Digitalisierung von Forschung",
     "by": "gramelsberger",
+    "with": [],
     "date": "2-3 May 2019",
     "startDate": "2019-05-02",
     "endDate": "2019-05-03",
@@ -1022,6 +1146,7 @@
   {
     "name": "Philosophy of Computational Sciences",
     "by": "gramelsberger",
+    "with": [],
     "date": "8 April 2019",
     "startDate": "2019-04-08",
     "endDate": "2019-04-08",
@@ -1032,6 +1157,7 @@
   {
     "name": "Philosophy of Science investigating Computational Neuroscience",
     "by": "gramelsberger",
+    "with": [],
     "date": "27-28 February 2019",
     "startDate": "2019-02-27",
     "endDate": "2019-02-28",
@@ -1042,6 +1168,7 @@
   {
     "name": "Augmenting Human Intellect",
     "by": "gramelsberger",
+    "with": [],
     "date": "15 February 2019",
     "startDate": "2019-02-15",
     "endDate": "2019-02-15",
@@ -1052,6 +1179,7 @@
   {
     "name": "The challenge of non-linearity",
     "by": "gramelsberger",
+    "with": [],
     "date": "31 January 2019",
     "startDate": "2019-01-31",
     "endDate": "2019-01-31",
@@ -1062,6 +1190,7 @@
   {
     "name": "Über Körper- und Modellschichtung: 'Computer Vision' oder was Roboter von uns sehen sollen",
     "by": "kasprowicz",
+    "with": [],
     "date": "14 December 2018",
     "startDate": "2018-12-14",
     "endDate": "2018-12-14",
@@ -1072,6 +1201,7 @@
   {
     "name": "Beyond a (Known) Self: Mediatechnicity and the Anthropological Paradox",
     "by": "kasprowicz",
+    "with": [],
     "date": "15-18 November 2018",
     "startDate": "2018-11-15",
     "endDate": "2018-11-18",
@@ -1082,6 +1212,7 @@
   {
     "name": "Robots and Dignity",
     "by": "kraemer",
+    "with": [],
     "date": "14-16 November 2018",
     "startDate": "2018-11-14",
     "endDate": "2018-11-16",
@@ -1092,6 +1223,7 @@
   {
     "name": "Self-(un-)Obstrusiveness – Embodiment in the Age of Mediatechnicity",
     "by": "kasprowicz",
+    "with": [],
     "date": "19-22 September 2018",
     "startDate": "2018-09-19",
     "endDate": "2018-09-22",
@@ -1102,6 +1234,7 @@
   {
     "name": "Shaping Haptics, Meeting Humans: Data-Clustering Algorithms in Human-Robot-Collaborations",
     "by": "kasprowicz",
+    "with": [],
     "date": "27 July 2018",
     "startDate": "2018-08-27",
     "endDate": "2018-08-27",
@@ -1112,6 +1245,7 @@
   {
     "name": "Die Entgrenzung des Banalen: Zum Begriff des Embodiment in der Robotik",
     "by": "kasprowicz",
+    "with": [],
     "date": "21-23 June 2018",
     "startDate": "2018-07-21",
     "endDate": "2018-07-23",
@@ -1122,6 +1256,7 @@
   {
     "name": "Instanteneous Past: On Body Images and Algorithmic Proximity",
     "by": "kasprowicz",
+    "with": [],
     "date": "14-15 June 2018",
     "startDate": "2018-07-14",
     "endDate": "2018-07-15",
@@ -1132,6 +1267,7 @@
   {
     "name": "Exo-Selbst und Endo-Sphären: Zu einem medienanthropologischen Konzept der Immersion",
     "by": "kasprowicz",
+    "with": [],
     "date": "7-9 February 2018",
     "startDate": "2018-02-07",
     "endDate": "2018-02-09",
@@ -1142,6 +1278,7 @@
   {
     "name": "Mark-up languages as tools for standardizing modeling in science",
     "by": "gramelsberger",
+    "with": [],
     "date": "22-23 November 2018",
     "startDate": "2018-11-22",
     "endDate": "2018-11-23",
@@ -1152,6 +1289,7 @@
   {
     "name": "The technoromanticism of ontography. Using computer-aided design for direct access to things, but possible ones",
     "by": "gramelsberger",
+    "with": [],
     "date": "17-19 October 2018",
     "startDate": "2018-10-17",
     "endDate": "2018-10-19",
@@ -1162,6 +1300,7 @@
   {
     "name": "Parallelgesellschaft der Maschinen",
     "by": "gramelsberger",
+    "with": [],
     "date": "5-7 October 2018",
     "startDate": "2018-10-05",
     "endDate": "2018-10-07",
@@ -1172,6 +1311,7 @@
   {
     "name": "Labore - Herstellungsorte temporaler Artifizialitäten",
     "by": "gramelsberger",
+    "with": [],
     "date": "27-28 September 2018",
     "startDate": "2018-09-27",
     "endDate": "2018-09-28",
@@ -1182,6 +1322,7 @@
   {
     "name": "Technologie und ihre Auswirkungen auf Individuen, Gesellschaft und Wissenschaft",
     "by": "gramelsberger",
+    "with": [],
     "date": "7 September 2018",
     "startDate": "2018-09-07",
     "endDate": "2018-09-07",
@@ -1192,6 +1333,7 @@
   {
     "name": "Mediatechnicity",
     "by": "gramelsberger",
+    "with": [],
     "date": "19-22 September 2018",
     "startDate": "2018-09-19",
     "endDate": "2018-09-22",
@@ -1202,6 +1344,7 @@
   {
     "name": "Mastering temporal regimes in science",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 September 2018",
     "startDate": "2018-09-06",
     "endDate": "2018-09-06",
@@ -1212,6 +1355,7 @@
   {
     "name": "Scaling in modelling and simulation",
     "by": "gramelsberger",
+    "with": [],
     "date": "22 June 2018",
     "startDate": "2018-06-22",
     "endDate": "2018-06-22",
@@ -1222,6 +1366,7 @@
   {
     "name": "Living Labs, kollaboratives Forschungsdatenmanagement und Transfermetriken",
     "by": "gramelsberger",
+    "with": [],
     "date": "13 June 2018",
     "startDate": "2018-06-13",
     "endDate": "2018-06-13",
@@ -1232,6 +1377,7 @@
   {
     "name": "FAIR4U Digitalisierung der Wissenschaft erforschen und in der Lehre kommunizieren",
     "by": "gramelsberger",
+    "with": [],
     "date": "6 June 2018",
     "startDate": "2018-06-06",
     "endDate": "2018-06-06",
@@ -1242,6 +1388,7 @@
   {
     "name": "Einsichten in Modelle und Modellierung",
     "by": "gramelsberger",
+    "with": [],
     "date": "17 April 2018",
     "startDate": "2018-04-17",
     "endDate": "2018-04-17",
@@ -1252,6 +1399,7 @@
   {
     "name": "Kognitive Grenzen im Umgang mit Komplexität",
     "by": "gramelsberger",
+    "with": [],
     "date": "14 April 2018",
     "startDate": "2018-04-14",
     "endDate": "2018-04-14",
@@ -1262,6 +1410,7 @@
   {
     "name": "Tech-Bodies. Thresholds of biological bodies and technological innovation",
     "by": "gramelsberger",
+    "with": [],
     "date": "15 March 2018",
     "startDate": "2018-03-15",
     "endDate": "2018-03-15",
@@ -1272,6 +1421,7 @@
   {
     "name": "History of continuous culture techniques and their promise of directed evolution",
     "by": "gramelsberger",
+    "with": [],
     "date": "12 February 2018",
     "startDate": "2018-02-12",
     "endDate": "2018-02-12",
@@ -1282,6 +1432,7 @@
   {
     "name": "Erkenntnisformen des Neuen",
     "by": "gramelsberger",
+    "with": [],
     "date": "31 January 2018",
     "startDate": "2018-01-31",
     "endDate": "2018-01-31",
@@ -1292,6 +1443,7 @@
   {
     "name": "Mediatechnicity",
     "by": "gramelsberger",
+    "with": [],
     "date": "12 January 2018",
     "startDate": "2018-01-12",
     "endDate": "2018-01-12",
@@ -1302,6 +1454,7 @@
   {
     "name": "Philosophie, Klima, Komplexe Systeme",
     "by": "gramelsberger",
+    "with": [],
     "date": "7 December 2017",
     "startDate": "2017-12-07",
     "endDate": "2017-12-07",
@@ -1312,6 +1465,7 @@
   {
     "name": "Promising Care, Longing for Data",
     "by": "gramelsberger",
+    "with": [],
     "date": "2-4 November 2017",
     "startDate": "2017-11-02",
     "endDate": "2017-11-04",
@@ -1322,6 +1476,7 @@
   {
     "name": "Die Kunst des Modellierens",
     "by": "gramelsberger",
+    "with": [],
     "date": "23 October 2017",
     "startDate": "2017-10-23",
     "endDate": "2017-10-23",
@@ -1332,6 +1487,7 @@
   {
     "name": "Base-calling Algorithmen. Epistemische Folgen der Automatisierung der Gensequenzierung in den 1970ern und 1980ern auf den Gen-Begriff",
     "by": "gramelsberger",
+    "with": [],
     "date": "12-14 October 2017",
     "startDate": "2017-10-12",
     "endDate": "2017-10-14",
@@ -1342,6 +1498,7 @@
   {
     "name": "Menschenwürde und die Darstellung von Flucht in den Medien",
     "by": "kraemer",
+    "with": [],
     "date": "15-17 February 2017",
     "startDate": "2017-02-15",
     "endDate": "2017-02-17",
@@ -1352,6 +1509,7 @@
   {
     "name": "Peter Singer und die Anfänge der Tierethik in der Moderne",
     "by": "kraemer",
+    "with": [],
     "date": "12 January 2016",
     "startDate": "2016-01-12",
     "endDate": "2016-01-12",
@@ -1359,5 +1517,4 @@
     "in": "Mensch-Tier-Ethik im interdisziplinären Diskurs",
     "institution": "RWTH Aachen"
   }
-
 ]
