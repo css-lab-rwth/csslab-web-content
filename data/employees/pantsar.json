@@ -13,6 +13,19 @@
     "publications":{
         "reviewed":[
             {
+                "name": "Towards an Epistemology of Artificial Mathematical Reasoning",
+                "authors": "Pantsar, Markus",
+                "year": "2026",
+                "in": "Synthese",
+                "volume": "208",
+                "pages": "261",
+                "city": "",
+                "doi": "10.1007/s11229-026-05905-2",
+                "publisher": "",
+                "url": "",
+                "in_print": false
+            },
+            {
                 "name": "Why Mental Metaphors Do Not Help Us Understand Chatbot Mistakes",
                 "authors": "Pantsar, Markus & Fabry, Regina.",
                 "year": "2026",
@@ -163,7 +176,7 @@
                 "volume": "9",
                 "pages": "57",
                 "city": "",
-                "doi": "doi.org/10.3998/ergo.3120",
+                "doi": "10.3998/ergo.3120",
                 "publisher": "",
                 "url": "https://journals.publishing.umich.edu/ergo/article/id/3120/",
                 "in_print": false

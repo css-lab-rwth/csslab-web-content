@@ -1,12 +1,56 @@
 [
   {
+    "name": "AI and the Homogenization of Thought",
+    "by": "pantsar",
+    "with": [],
+    "date": "29 January 2027",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-29",
+    "type": "OecherLab Public Talk",
+    "in": "",
+    "institution": "Aachen"
+  },
+  {
+    "name": "The Problematic Analogy between Generative AI and Human Problem Solving",
+    "by": "pantsar",
+    "with": [],
+    "date": "17 December 2026",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "type": "Computational Science Studies Lab Colloquium",
+    "in": "",
+    "institution": "RWTH Aachen University"
+  },
+  {
     "name": "AI in Scientific Research: A Methodological Revolution?",
     "by": "pantsar",
     "with": [],
-    "date": "4 December 2026",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-04",
+    "date": "3 December 2026",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
     "type": "Keynote, AI Winter School 2026",
+    "in": "",
+    "institution": "Leuphana University of Lüneburg"
+  },
+  {
+    "name": "Re-Thinking Teaching in the Age of Generative AI",
+    "by": "pantsar",
+    "with": [],
+    "date": "3 December 2026",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "type": "Workshop Lead, AI Winter School 2026",
+    "in": "",
+    "institution": "Leuphana University of Lüneburg"
+  },
+  {
+    "name": "Grading and Evaluation with and despite AI",
+    "by": "pantsar",
+    "with": [],
+    "date": "3 December 2026",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "type": "Workshop Lead, AI Winter School 2026",
     "in": "",
     "institution": "Leuphana University of Lüneburg"
   },

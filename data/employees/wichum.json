@@ -2,7 +2,7 @@
     "name": "Ricky Wichum",
     "ref": "wichum",
     "title": "Dr.",
-    "status": "Post-Doc",
+    "status": "Project Coordinator and Head of Research Unit „Edition wissenschaftliche Software“",
     "cv": "Ricky Wichum is the Head of the Research Unit for the Academy project \"Edition wissenschaftliche Software\" (EWS) - Edition of Scientific Software - at the Chair of Theory of Science and Technology at RWTH Aachen. Ricky is a sociologist and historian of technology who works at the intersection of the history of technology and political sociology. His research focuses on the histories of (super-)computing, the rise of electronic government, and the securitization of social infrastructures. In his first book, \"Biometrie. Zur Soziologie der Identifikation\" (2017), Ricky explores how biometric identification technologies address control issues in liberal societies. The monograph \"Simulation for All. Supercomputing in Stuttgart\" (2021) (co-authored with David Gugerli) analyzed how supercomputing has developed through ongoing reconfigurations of computing, science, industry, and politics. His most recent book, \"Die Datenverarbeitung der Schweiz\" (2026), examines how the use of computers in public administration and the development of computer science at ETH Zurich have mutually influenced each other. His work has been supported by fellowships at the Institute for Advanced Study on Media Cultures of Computer Simulation (MECS) in Lüneburg, the University of Copenhagen, the KHK \"Cultures of Research\" in Aachen, and the University of California, Berkeley.",
     "img": "wichum.jpeg",
     "field": "",
@@ -14,237 +14,505 @@
     "link_text": "ORCID",
     "projects": [],
     "publications": {
-        "reviewed":[],
+        "reviewed": [],
         "books": [
-        {
-            "name":"Biometrie. Zur Soziologie der Identifikation",
-            "authors":"Wichum, Ricky",
-            "year":"2017",
-            "in":"",
-            "pages":"",
-            "city":"",
-            "publisher":"Wilhelm Fink"
-        },
-        {
-            "name": "An den Grenzen der Berechenbarkeit. Supercomputing in Stuttgart",
-            "authors": "Wichum, Ricky; Gugerli, David",
-            "year": "2020",
-            "in": "",
-            "pages": "",
-            "city": "",
-            "publisher": "Chronos"
-        },
-        {
-            "name": "Simulation for All. The Politics of Supercomputing in Stuttgart",
-            "authors": "Wichum, Ricky; Gugerli, David",
-            "year": "2021",
-            "in": "",
-            "pages": "",
-            "city": "",
-            "publisher": "Chronos"
-        },
-                {
-            "name": "Zur Geschichte des digitalen Zeitalters",
-            "authors": "Wichum, Ricky; Zetti, Daniela (eds.)",
-            "year": "2022",
-            "in": "",
-            "pages": "",
-            "city": "",
-            "publisher": "Springer"
-        },
-                {
-            "name": "Die Datenverarbeitung in der Schweiz. Zur Informatik der staatlichen Verwaltung in der Schweiz (1960-1986)",
-            "authors": "Wichum, Ricky",
-            "year": "2026",
-            "in": "",
-            "pages": "",
-            "city": "",
-            "publisher": "Brill I Ferdinand Schöningh (Reihe Geschichte der technischen Kultur)"
-        }
+            {
+                "name": "Die Datenverarbeitung der Schweiz. Zur Informatik der staatlichen Verwaltung 1960-1986",
+                "authors": "Wichum, Ricky",
+                "year": "2026",
+                "in": "",
+                "pages": "",
+                "city": "",
+                "publisher": "Brill I Ferdinand Schöningh (Reihe Geschichte der technischen Kultur, Band 18)",
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://brill.com/display/title/74817?language=de"
+                    }
+                ]
+            },
+            {
+                "name": "Zur Geschichte des digitalen Zeitalters",
+                "authors": "Wichum, Ricky; Zetti, Daniela (eds.)",
+                "year": "2022",
+                "in": "",
+                "pages": "",
+                "city": "",
+                "publisher": "Springer",
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://link.springer.com/book/10.1007/978-3-658-34506-8"
+                    },
+                    {
+                        "text": "Review: Christopher Kirchberg, H-Soz-Kult, December 2022",
+                        "url": "https://www.hsozkult.de/publicationreview/id/reb-128045"
+                    },
+                    {
+                        "text": "Review: Massimilano Livi, TriBES, January 2023",
+                        "url": "https://tribes.hypotheses.org/2801"
+                    }
+                ]
+            },
+            {
+                "name": "Simulation for All. The Politics of Supercomputing in Stuttgart",
+                "authors": "Wichum, Ricky; Gugerli, David",
+                "year": "2021",
+                "in": "",
+                "pages": "",
+                "city": "",
+                "publisher": "Chronos",
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://www.chronos-verlag.ch/node/28048"
+                    }
+                ]
+            },
+            {
+                "name": "An den Grenzen der Berechenbarkeit. Supercomputing in Stuttgart",
+                "authors": "Wichum, Ricky; Gugerli, David",
+                "year": "2020",
+                "in": "",
+                "pages": "",
+                "city": "",
+                "publisher": "Chronos",
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://www.chronos-verlag.ch/node/28049"
+                    },
+                    {
+                        "text": "Review: Martin Schmitt, H-Soz-Kult, April 2025",
+                        "url": "https://www.hsozkult.de/publicationreview/id/reb-96086"
+                    },
+                    {
+                        "text": "Review: Gabriele Gramelsberger, Technikgeschichte, 89/2, 2022, S. 182-183",
+                        "url": "https://www.nomos-elibrary.de/de/10.5771/0040-117X-2022-2/tg-technikgeschichte-jahrgang-89-2022-heft-2"
+                    },
+                    {
+                        "text": "Review: Radomír Novotny, Bulletin CH, 11.6.2021",
+                        "url": "https://web.archive.org/web/20260212000041/https://www.bulletin.ch/de/news-detail/buch-an-den-grenzen-der-berechenbarkeit.html"
+                    }
+                ]
+            },
+            {
+                "name": "Biometrie. Zur Soziologie der Identifikation",
+                "authors": "Wichum, Ricky",
+                "year": "2017",
+                "in": "",
+                "pages": "",
+                "city": "",
+                "publisher": "Wilhelm Fink",
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://brill.com/display/title/52766?language=de"
+                    }
+                ]
+            }
         ],
         "contributions": [
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2026",
-            "name":"Just Code: Power, Inequality, and the Political Economy of IT Ed. by Jeffrey R. Yost and Gerardo Con Díaz‘",
-            "in_author":"",
-            "in":"Technology and Culture",
-            "volume":"67 (3)",
-            "pages":"1023–24",
-            "city":"",
-            "publisher":"",
-            "doi":"https://doi.org/10.1353/tech.2026.a996517",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2022",
-            "name":"Der Computer als Maschine in Niklas Luhmanns Systemtheorie der Verwaltung der 1960er Jahre",
-            "in_author":"",
-            "in":"Soziale Systeme. Zeitschrift für soziologische Theorie",
-            "volume":"25",
-            "pages":"226-233",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, R., Zetti, D.",
-            "year":"2022",
-            "name":"Transformation. Die Erfahrung der Ankündigung von Wandel und Veränderung",
-            "in_author":"Wichum and Zetti eds.",
-            "in":"Zur Geschichte des digitalen Zeitalters",
-            "volume":"",
-            "pages":"1-11",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Ricky Wichum, David Gugerli",
-            "year":"2022",
-            "name":"Supercomputing and the Emergence of Digital Federalism",
-            "in_author":"Bory and Zetti eds.",
-            "in":"Digital Federalism. Information, Institutions, Infrastructures (1950-2000)",
-            "volume":"",
-            "pages":"117-140",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2021",
-            "name":"Niklas Luhmann: Theorie der Verwaltungswissenschaften (1966)",
-            "in_author":"Wulz et al. eds.",
-            "in":"Deregulation und Restauration. Eine politische Wissensgeschichte",
-            "volume":"",
-            "pages":"90-103",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2019",
-            "name":"Auf der Schwelle. Die Systemtheorie Niklas Luhmanns, die Kybernetik und der Computer um 1970",
-            "in_author":"Friedrich et al. eds.",
-            "in":"Steuern und Regeln. Jahrbuch Technikphilosophie",
-            "volume":"",
-            "pages":"85-101",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2019",
-            "name":"Recht und Verwaltungsautomation um 1960",
-            "in_author":"Kipker et al. eds.",
-            "in":"Der normative Druck des Faktischen. Technologische Herausforderungen des Rechts und seine Fundierung in sozialer Praxis (Archiv für Rechts- und Sozialphilosophie. Beiheft)",
-            "volume":"",
-            "pages":"69-87",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2019",
-            "name":"Cybersecurity",
-            "in_author":"Rieger and Kasprowicz eds.",
-            "in":"Handbuch Virtualität",
-            "volume":"669-680",
-            "pages":"",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, R., Kaufmann, S.",
-            "year":"2016",
-            "name":"Risk and Security. Diagnosis of the Present in the Context of (Post-)Modern Insecurities",
-            "in_author":"",
-            "in":"Historical Social Research",
-            "volume":"41",
-            "pages":"48-69",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, R., Kaufmann, S.",
-            "year":"2015",
-            "name":"Die Technisierung der Sicherheitsproduktion und ihre Ambivalenzen. Das Beispiel biometrischer Identifikation",
-            "in_author":"Haverkamp and Arnold eds.",
-            "in":"Subjektive und objektivierte Bedingungen von (Un-) Sicherheit",
-            "volume":"",
-            "pages":"319-337",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-        {  
-            "authors":"Wichum, Ricky",
-            "year":"2014",
-            "name":"Editorial",
-            "in_author":"Blum, Kaufmann, and Wichum eds.",
-            "in":"Resilienz. Behemoth. A Journal on Civilisation",
-            "volume":"7",
-            "pages":"2-4",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-                    {  
-            "authors":"Wichum, Ricky",
-            "year":"2013",
-            "name":"Security as Dispositif. Michel Foucault in the Field of Security",
-            "in_author":"",
-            "in":"Foucault Studies",
-            "volume":"",
-            "pages":"164-171",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        },
-    {  
-            "authors":"Wichum, R., Haverkamp, R.",
-            "year":"2013",
-            "name":"Der Missbrauch biometrischer Systeme aus kriminologischer Sicht",
-            "in_author":"Dölling and Jehle eds.",
-            "in":"Täter-Taten-Opfer. Grundlagenfragen und aktuelle Probleme der Kriminalität und ihrer Kontrolle",
-            "volume":"",
-            "pages":"326-347",
-            "city":"",
-            "publisher":"",
-            "doi":"",
-            "url":"",
-            "in_print":false
-        }
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2022",
+                "name": "Der Computer als Maschine in Niklas Luhmanns Systemtheorie der Verwaltung der 1960er Jahre",
+                "in_author": "",
+                "in": "Soziale Systeme. Zeitschrift für soziologische Theorie",
+                "volume": "1(25)",
+                "pages": "226-233",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.degruyterbrill.com/document/doi/10.1515/sosys-2020-0014/pdf?licenseType=restricted"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Zetti, Daniela",
+                "year": "2022",
+                "name": "Transformation. Die Erfahrung der Ankündigung von Wandel und Veränderung",
+                "in_author": "Wichum and Zetti eds.",
+                "in": "Zur Geschichte des digitalen Zeitalters",
+                "volume": "",
+                "pages": "1-11",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://link.springer.com/chapter/10.1007/978-3-658-34506-8_1"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Gugerli, David",
+                "year": "2022",
+                "name": "Supercomputing and the Emergence of Digital Federalism",
+                "in_author": "Bory and Zetti eds.",
+                "in": "Digital Federalism. Information, Institutions, Infrastructures (1950-2000)",
+                "volume": "",
+                "pages": "117-140",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.schwabeonline.ch/schwabe-xaveropp/elibrary/start.xav?start=%2F%2F*%5B%40attr_id%3D%27pdf.978-3-7965-4509-2.9783796545092_Paolo_Bory_Daniela_Zetti_Digital_federalism_balancing_automation_authority_and_autonomy%27%20and%20%40outline_id%3D%27pdf.978-3-7965-4509-2.9783796545092_Paolo_Bory_Daniela_Zetti_Digital_federalism_balancing_automation_authority_and_autonomy%27%5D#/text/pdf.978-3-7965-4509-2.9783796545092_David_Gugerli_Ricky_Wichum_Supercomputing_and_the_emergence_of_digital_federalism"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2021",
+                "name": "Niklas Luhmann: Theorie der Verwaltungswissenschaften (1966)",
+                "in_author": "Wulz et al. eds.",
+                "in": "Deregulation und Restauration. Eine politische Wissensgeschichte",
+                "volume": "",
+                "pages": "90-103",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://www.matthes-seitz-berlin.de/buch/deregulation-und-restauration.html"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2019",
+                "name": "Auf der Schwelle. Die Systemtheorie Niklas Luhmanns, die Kybernetik und der Computer um 1970",
+                "in_author": "Friedrich et al. eds.",
+                "in": "Steuern und Regeln. Jahrbuch Technikphilosophie",
+                "volume": "",
+                "pages": "85-101",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.nomos-elibrary.de/de/10.5771/9783845296548-85/auf-der-schwelle-die-soziologische-systemtheorie-niklas-luhmanns-die-kybernetik-und-der-computer-um-1970"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2019",
+                "name": "Recht und Verwaltungsautomation um 1960",
+                "in_author": "Kipker et al. eds.",
+                "in": "Der normative Druck des Faktischen. Technologische Herausforderungen des Rechts und seine Fundierung in sozialer Praxis (Archiv für Rechts- und Sozialphilosophie. Beiheft)",
+                "volume": "",
+                "pages": "69-87",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://www.steiner-verlag.de/Der-normative-Druck-des-Faktischen-Technologische-Herausforderungen-des-Rechts-und-seine-Fundierung-in-sozialer-Praxis/9783515121965"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2019",
+                "name": "Cybersecurity",
+                "in_author": "Rieger and Kasprowicz eds.",
+                "in": "Handbuch Virtualität",
+                "volume": "",
+                "pages": "669-680",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://link.springer.com/chapter/10.1007/978-3-658-16342-6_36"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Kaufmann, Stefan",
+                "year": "2016",
+                "name": "Risk and Security. Diagnosis of the Present in the Context of (Post-)Modern Insecurities",
+                "in_author": "",
+                "in": "Historical Social Research",
+                "volume": "41(1)",
+                "pages": "48-69",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Open access",
+                        "url": "https://www.ssoar.info/ssoar/handle/document/46469"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Kaufmann, Stefan",
+                "year": "2015",
+                "name": "Die Technisierung der Sicherheitsproduktion und ihre Ambivalenzen. Das Beispiel biometrischer Identifikation",
+                "in_author": "Haverkamp and Arnold eds.",
+                "in": "Subjektive und objektivierte Bedingungen von (Un-) Sicherheit",
+                "volume": "",
+                "pages": "319-337",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Publisher",
+                        "url": "https://www.duncker-humblot.de/buch/subjektive-und-objektivierte-bedingungen-von-un-sicherheit-9783428148943/"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2014",
+                "name": "Editorial",
+                "in_author": "Blum, Kaufmann, and Wichum eds.",
+                "in": "Resilienz. Behemoth. A Journal on Civilisation",
+                "volume": "7(2)",
+                "pages": "2-4",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://freijournals.ub.uni-freiburg.de/behemoth/journal/?id=10218"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2013",
+                "name": "Security as Dispositif. Michel Foucault in the Field of Security",
+                "in_author": "",
+                "in": "Foucault Studies",
+                "volume": "15",
+                "pages": "164-171",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://rauli.cbs.dk/index.php/foucault-studies/article/view/3996"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Haverkamp, Rita",
+                "year": "2013",
+                "name": "Der Missbrauch biometrischer Systeme aus kriminologischer Sicht",
+                "in_author": "Dölling and Jehle eds.",
+                "in": "Täter-Taten-Opfer. Grundlagenfragen und aktuelle Probleme der Kriminalität und ihrer Kontrolle",
+                "volume": "",
+                "pages": "326-347",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "PDF",
+                        "url": "http://www.krimg.de/drupal/files/9783942865111.pdf"
+                    }
+                ]
+            }
+        ],
+        "reviews": [
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2026",
+                "name": "Review of Jeffrey R. Yost and Gerardo Con Díaz (Ed.). Just Code. Power, Inequality, and the Political Economy of IT",
+                "in_author": "",
+                "in": "Technology & Culture",
+                "volume": "3(67)",
+                "pages": "1023-1024",
+                "city": "",
+                "publisher": "",
+                "doi": "https://doi.org/10.1353/tech.2026.a996517",
+                "url": "",
+                "in_print": false,
+                "links": []
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2024",
+                "name": "Review of Rudolf Seising (Ed.). Geschichten der Künstlichen Intelligenz in der Bundesrepublik Deutschland",
+                "in_author": "",
+                "in": "Technology & Culture",
+                "volume": "4(65)",
+                "pages": "1406-1408",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://muse.jhu.edu/pub/1/article/940499/pdf"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2022",
+                "name": "Review of Gabriele Balbi and Andreas Fickers. History of the International Telecommunication Union (ITU). Transnational Techno-Diplomacy from the Telegraph to the Internet",
+                "in_author": "",
+                "in": "Technikgeschichte",
+                "volume": "3(88)",
+                "pages": "325-326",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.nomos-elibrary.de/de/10.5771/0040-117X-2022-3/tg-technikgeschichte-jahrgang-89-2022-heft-3"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2019",
+                "name": "Erfasst! Andreas Bernard entwirft eine Ideologiekritik der digitalen Kultur, Review of Andreas Bernard. Komplizen des Erkennungsdienstes. Das Selbst in der digitalen Kultur",
+                "in_author": "",
+                "in": "Soziopolis",
+                "volume": "(10 January)",
+                "pages": "",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.soziopolis.de/erfasst.html"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2009",
+                "name": "Review of Jörg Potthast, Die Bodenhaftung der Netzwerkgesellschaft",
+                "in_author": "",
+                "in": "traverse. Zeitschrift für Geschichte",
+                "volume": "3",
+                "pages": "168-170",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.e-periodica.ch/cntmng?pid=tra-001%3A2009%3A3%3A%3A234"
+                    }
+                ]
+            }
+        ],
+        "misc": [
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2020",
+                "name": "Rechnen in den Geistes- und Sozialwissenschaften",
+                "in_author": "",
+                "in": "Blog “Cache”",
+                "volume": "",
+                "pages": "",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://cache.ch/blog/rechnenindengeistesundsozialwissenschaften"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky",
+                "year": "2015",
+                "name": "Souveränität und Hypertrophie. Zum Nachleben der “Kontrollgesellschaften”",
+                "in_author": "",
+                "in": "Soziopolis",
+                "volume": "(4 November)",
+                "pages": "",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.soziopolis.de/souveraenitaet-und-hypertrophie.html"
+                    }
+                ]
+            },
+            {
+                "authors": "Wichum, Ricky; Blum, Sabine",
+                "year": "2012",
+                "name": "Conference Review “Security Dispositifs. Technology – Space – Event”",
+                "in_author": "",
+                "in": "H-Soz-Kult",
+                "volume": "(21 June)",
+                "pages": "",
+                "city": "",
+                "publisher": "",
+                "doi": "",
+                "url": "",
+                "in_print": false,
+                "links": [
+                    {
+                        "text": "Online",
+                        "url": "https://www.hsozkult.de/conferencereport/id/fdkn-122922"
+                    }
+                ]
+            }
         ]
-    }
+    },
+    "status_link": "https://www.edition-software.net/"
 }

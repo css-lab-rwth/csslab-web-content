@@ -1128,8 +1128,7 @@
             "publisher":"Nomos",
             "doi":"",
             "in_print":true,
-            "namex":"",
-            "href":""
+            "url":""
          },
          {
             "name":"ReGenesis. Leben als Laborartefakt",
@@ -1143,8 +1142,7 @@
             "publisher":"",
             "doi":"10.1515/dzph-2020-0051",
             "in_print":false,
-            "namex":"open access:",
-            "href":"https://www.degruyter.com/document/doi/10.1515/dzph-2020-0051/html"
+            "url":"https://www.degruyter.com/document/doi/10.1515/dzph-2020-0051/html"
          },
          {
             "name":"Synthetic Morphology – A vision of engineering biological form",
@@ -1158,8 +1156,7 @@
             "publisher":"",
             "doi":"10.1007/s10739-020-09601-w",
             "in_print":false,
-            "namex":"open access:",
-            "href":"https://link.springer.com/article/10.1007/s10739-020-09601-w"
+            "url":"https://link.springer.com/article/10.1007/s10739-020-09601-w"
          },
          {
             "name":"Philosophical Perspectives on Earth System Modeling: Truth, Adequacy and Understanding",
@@ -1171,10 +1168,9 @@
             "pages":"",
             "city":"",
             "publisher":"",
-            "doi":"e2019MS001720",
+            "doi":"10.1029/2019MS001720",
             "in_print":false,
-            "namex":"open access:",
-            "href":"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS001720"
+            "url":"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019MS001720"
          },
          {
             "name":"Mind the Game! Die Exteriorisierung des Geistes ins Spiel gebracht",
@@ -1188,8 +1184,7 @@
             "publisher":"",
             "doi":"",
             "in_print":false,
-            "namex":"open access:",
-            "href":"https://mediarep.org/bitstream/handle/doc/13539/ZfM_21_29-38_Gramelsberger_Rautzenberg_ea_Mind-the-Game_.pdf?sequence=2"
+            "url":"https://mediarep.org/bitstream/handle/doc/13539/ZfM_21_29-38_Gramelsberger_Rautzenberg_ea_Mind-the-Game_.pdf?sequence=2"
          },
          {
             "name":"Computational Science Studies. A Tool-Based Methodology for Studying Code",
@@ -1203,8 +1198,7 @@
             "publisher":"Verlag der Technischen Universität Graz",
             "doi":"",
             "in_print":false,
-            "namex":"open access:",
-            "href":"https://mediarep.org/bitstream/handle/doc/13539/ZfM_21_29-38_Gramelsberger_Rautzenberg_ea_Mind-the-Game_.pdf?sequence=2"
+            "url":"https://mediarep.org/bitstream/handle/doc/13539/ZfM_21_29-38_Gramelsberger_Rautzenberg_ea_Mind-the-Game_.pdf?sequence=2"
          },
          {
             "name":"Die Einschreibung möglicher Dinge. Zwei Urszenen der Computergrafik und eine onthographische Schneise",
@@ -1287,8 +1281,7 @@
             "pages":"89-94",
             "city":"",
             "publisher":"",
-            "namex":"open access:",
-            "href":"https://social-epistemology.com/2015/08/27/symbol-systems-as-cognitive-and-performative-hybrids-a-reply-to-axel-gelfert-gabriele-gramelsberger/"
+            "url":"https://social-epistemology.com/2015/08/27/symbol-systems-as-cognitive-and-performative-hybrids-a-reply-to-axel-gelfert-gabriele-gramelsberger/"
          },
          {
             "name":"Philosophical Perspectives on Synthetic Biology (Editorial)",
@@ -1332,8 +1325,7 @@
             "pages":"15-21",
             "city":"",
             "publisher":"",
-            "namex":"open access:",
-            "href":"https://mediarep.org/bitstream/handle/doc/2696/ZfM_04_31-37_Friedrich_Gramelsberger_Techniken_der_Ueberschreitung_.pdf?sequence=4&isAllowed=y"
+            "url":"https://mediarep.org/bitstream/handle/doc/2696/ZfM_04_31-37_Friedrich_Gramelsberger_Techniken_der_Ueberschreitung_.pdf?sequence=4&isAllowed=y"
          },
          {
             "name":"Conceiving processes in atmospheric models - General equations, subscale parameterizations, and superparameterizations",
@@ -1344,7 +1336,7 @@
             "pages":"233-24",
             "city":"",
             "publisher":"",
-            "doi":"10.1016/j.shpsb.2010.07.00"
+            "doi":"10.1016/j.shpsb.2010.07.005"
          },
          {
             "name":"Conceiving meteorology as the exact science of the atmosphere - Vilhelm Bjerknes revolutionary paper from 1904",
@@ -1356,8 +1348,7 @@
             "city":"",
             "publisher":"",
             "doi":"10.1127/0941-2948/2009/0415",
-            "namex":"open access:",
-            "href":"https://www.schweizerbart.de/papers/metz/detail/18/74384"
+            "url":"https://www.schweizerbart.de/papers/metz/detail/18/74384"
          },
          {
             "name":"Paradoxien ökologischer Reflexivität",
