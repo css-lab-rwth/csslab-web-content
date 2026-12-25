@@ -13,19 +13,19 @@
     "platforms": [
         {
             "name": "Linux (x86_64)",
-            "file": "/downloads/GICAT-2.0.0.AppImage",
+            "file": "/downloads/GICAT-2.0.1.AppImage",
             "ext": "AppImage",
-            "size": "113 MB"
+            "size": "113.1 MB"
         },
         {
             "name": "macOS (ARM64)",
-            "file": "/downloads/GICAT-2.0.0-arm64.dmg",
+            "file": "/downloads/GICAT-2.0.1-arm64.dmg",
             "ext": "DMG",
-            "size": "106 MB"
+            "size": "105.5 MB"
         },
         {
             "name": "Windows (x86_64)",
-            "file": "/downloads/GICAT-2.0.0.exe",
+            "file": "/downloads/GICAT-2.0.1.exe",
             "ext": "EXE",
             "size": "86.5 MB"
         }
